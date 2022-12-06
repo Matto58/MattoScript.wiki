@@ -12,6 +12,11 @@ Prints `<text>` to the console.
 - `<text>`
   - Text to print. If preceded with a dollar sign (`$`), prints the variable `$(varname)`.
 
+#### Example
+```
+con.out nl Example
+```
+
 #### Possible errors
 - `MTS-4`: `UnassignedVar`
 
@@ -28,6 +33,16 @@ Sets <val> to variable <name>.
 - `<val>`
   - The value to assign to the variable. Cannot contain an equals sign.
 
+#### Example
+```
+var $example=Example
+```
+
 ### Function `halt`
 #### Description
 Halts the program.
+
+#### Example
+```
+halt
+```
