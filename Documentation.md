@@ -14,3 +14,20 @@ Prints `<text>` to the console.
 
 #### Possible errors
 - `MTS-4`: `UnassignedVar`
+
+***
+
+## No-object
+### Function `var <name=$(varname)>=<val=(any)>`
+#### Description
+Sets <val> to variable <name>.
+
+#### Arguments
+- `<name>`
+  - Variable name. If not preceded with a dollar sign, variable will not be usable.
+- `<val>`
+  - The value to assign to the variable. Cannot contain an equals sign.
+
+### Function `halt`
+#### Description
+Halts the program.
