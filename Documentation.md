@@ -22,6 +22,42 @@ con.out nl Example
 
 ***
 
+## Object `flex`
+#### Description
+The FLEX (FiLe EXecutor) object.
+
+## Object `flex.file`
+### Function `flex.file.exec <filename=(any)>`
+#### Description
+Executes another file.
+
+#### Example
+```
+flex.file.exec hworld.mts
+```
+
+#### Possible errors
+- `MTS-3`: `FileNotFound`
+
+### Function `flex.file.loadVars <filename=(any)>`
+#### Description
+Loads variables from another file.
+
+#### Arguments
+- `<filename>`
+  - File name.
+
+#### Example
+```
+flex.file.loadVars hworldvar.mts
+con.out nl $hworld
+```
+
+#### Possible errors
+- `MTS-3`: `FileNotFound`
+
+***
+
 ## No-object
 ### Function `var <name=$(varname)>=<val=(any)>`
 #### Description
