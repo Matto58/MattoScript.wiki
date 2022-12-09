@@ -58,6 +58,51 @@ con.out nl $hworld
 
 ***
 
+## Object `func`
+#### Description
+The object for creating and calling user functions.
+
+### Function `func.start <funcname=(any)>`
+#### Description
+Initiates the function named `<funcname>`.
+
+#### Arguments
+- `<funcname>`
+  - Function name.
+
+#### Example
+```
+func.start main
+	con.out nl Hello World!
+func.end
+```
+
+### Function `func.end`
+#### Description
+Ends the function.
+
+#### Example
+```
+func.start main
+	con.out nl Hello World!
+func.end
+```
+
+### Function `func.call <funcname=(any)>`
+#### Description
+Calls the function named `<funcname>`.
+
+#### Arguments
+- `<funcname>`
+  - Function name.
+
+#### Example
+```
+func.call main
+```
+
+***
+
 ## No-object
 ### Function `var <name=$(varname)>=<val=(any)>`
 #### Description
