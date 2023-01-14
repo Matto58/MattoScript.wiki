@@ -1,3 +1,5 @@
+## *This is legacy, get the new docs [here](https://matto58.rf.gd/mtsdocs)!*
+
 ## Object `con`
 #### Description
 The console object for manipulating text in the console.
